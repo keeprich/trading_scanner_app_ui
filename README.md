@@ -75,6 +75,12 @@ pip install -r requirements.txt
 .\.venv\Scripts\python.exe run.py
 ```
 
+or
+
+```
+d:/Agentic_AI_apps/trading_scanner_app/.venv/Scripts/python.exe run.py
+```
+
 App URL:
 
 - http://localhost:5000
